@@ -170,9 +170,9 @@ Mindset: "Learn. Build. Innovate. Repeat."
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=3500&pause=1200&color=BB86FC&center=true&vCenter=true&width=700&height=45&lines=TEAM+X+ARYAN+%7C+INNOVATION+HUB;Dream+%E2%86%92+Build+%E2%86%92+Innovate;Thanks+for+Visiting+My+Profile" />
 
-br/>
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:<080B1A,25:240046,50:7209B7,75:4361EE,100:00D9FF&height=120&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,25:240046,50:7209B7,75:4361EE,100:00D9FF&height=120&section=footer&animation=fadeIn" />
 
 </div>
 
