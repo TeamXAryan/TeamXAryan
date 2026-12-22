@@ -119,36 +119,27 @@ Mindset: "Learn. Build. Innovate. Repeat."
 
 <!-- TROPHIES -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100B24,50:3C096C,100:00B4D8&height=55&section=header&text=GITHUB%20TROPHIES&fontSize=24&fontColor=FFFFFF&animation=fadeIn" />
 
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=TeamXAryan&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10" />
-
-</div>
 
 ---
 
 <!-- CONTRIBUTION GRAPH -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100B24,50:3C096C,100:00B4D8&height=55&section=header&text=CONTRIBUTION%20ACTIVITY&fontSize=24&fontColor=FFFFFF&animation=fadeIn" />
+
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TeamXAryan&bg_color=0D1117&color=BB86FC&line=00D9FF&point=FFFFFF&area=true&area_color=7209B7&hide_border=true&custom_title=Team%20X%20Aryan%20Activity" />
+  <h3>⚡ BUILD • CREATE • INNOVATE ⚡</h3>
 
-<br/>
-
-<!-- ANIMATED SNAKE -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TeamXAryan/TeamXAryan/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TeamXAryan/TeamXAryan/output/github-contribution-grid-snake.svg">
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/TeamXAryan/TeamXAryan/output/github-contribution-grid-snake.svg">
-</picture>
+  <img
+    width="100%"
+    src="./github-trophy.png"
+    alt="Team X Aryan"
+  />
 
 </div>
 
----
+<br/>
 
 <!-- CONNECT -->
 
